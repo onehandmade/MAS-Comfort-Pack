@@ -26,6 +26,8 @@ Closing the game without telling Monika goodbye no longer costs affection and no
 
 Note: with this installed, real crashes also get no special crash greeting.
 
+Note: some MAS scenes close the game by themselves, such as the ghost greeting. Those already count as a normal close in MAS, so they never cost affection with or without this submod.
+
 ## Settings
 
 Everything is controlled from the **Submods** page in the game menu. No file editing needed. Both submods are on by default.
